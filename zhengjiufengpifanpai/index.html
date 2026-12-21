@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>拯救疯批反派的我总在挨c笔趣阁_在线阅读_正版书友社区</title>
+<meta name="description" content="拯救疯批反派的我总在挨c笔趣阁官方书友站，提供拯救疯批反派的我总在挨c笔趣阁在线阅读、章节目录、人物解析、更新动态与书评讨论，正版更新抢先看。">
+<meta name="keywords" content="拯救疯批反派的我总在挨c笔趣阁,拯救疯批反派的我总在挨c笔趣阁在线阅读,拯救疯批反派的我总在挨c笔趣阁章节目录">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#16213a;
+  --ink-2:#243459;
+  --brand:#2f6df6;
+  --brand-2:#6b8bff;
+  --accent:#f2734a;
+  --accent-2:#ffb27a;
+  --paper:#f4f7fd;
+  --card:#ffffff;
+  --line:#dce4f2;
+  --muted:#5d6b86;
+  --ok:#1f9e78;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,50,98,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.35rem + .9vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,1rem + 1.4vw,2rem)}
+h3{font-size:clamp(1.05rem,.9rem + .6vw,1.3rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,253,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.02rem;letter-spacing:.01em;
+  color:var(--ink);flex:0 0 auto;
+}
+.logo .mark{
+  width:2.2rem;height:2.2rem;border-radius:.7rem;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(47,109,246,.35);
+}
+.logo span.t{white-space:nowrap}
+.nav-toggle{
+  margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:.7rem;padding:.45rem .8rem;color:var(--ink);font-weight:600;
+  display:inline-flex;align-items:center;gap:.4rem;
+}
+.nav-toggle .bars{width:1.1rem;height:.8rem;position:relative;display:inline-block}
+.nav-toggle .bars i{
+  position:absolute;left:0;right:0;height:2px;background:var(--ink);border-radius:2px;transition:.25s;
+}
+.nav-toggle .bars i:nth-child(1){top:0}
+.nav-toggle .bars i:nth-child(2){top:calc(50% - 1px)}
+.nav-toggle .bars i:nth-child(3){bottom:0}
+.nav-toggle[aria-expanded="true"] .bars i:nth-child(1){transform:translateY(.36rem) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] .bars i:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] .bars i:nth-child(3){transform:translateY(-.36rem) rotate(-45deg)}
+.site-nav{display:none}
+.site-nav.open{display:block}
+.site-nav ul{list-style:none;margin:.2rem 0 0;padding:0 0 .4rem;display:flex;flex-direction:column;gap:.15rem}
+.site-nav a{
+  display:block;padding:.6rem .7rem;border-radius:.6rem;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:#e6eeff;color:var(--brand)}
+.search-box{display:flex;gap:.4rem;margin:.4rem 0 .6rem}
+.search-box input{
+  flex:1 1 auto;min-width:0;padding:.55rem .8rem;border-radius:.7rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#9aa8c0}
+.search-box button{
+  border:0;border-radius:.7rem;padding:.55rem 1rem;font-weight:700;color:#fff;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+}
+.msg{font-size:.85rem;color:var(--muted);min-height:1.2em}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(242,115,74,.20),transparent 60%),
+    radial-gradient(700px 380px at 5% 0%,rgba(107,139,255,.28),transparent 62%),
+    linear-gradient(180deg,#eef2fb,#f4f7fd);
+  padding:clamp(2rem,5vw,3.6rem) 0 clamp(1.6rem,4vw,2.6rem);
+}
+.hero-grid{display:grid;gap:clamp(1.4rem,4vw,2.6rem);grid-template-columns:1fr;align-items:center}
+.hero .kicker{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.82rem;font-weight:700;
+  color:var(--brand);background:#e6eeff;border-radius:999px;padding:.25rem .85rem;margin-bottom:.9rem;
+}
+.hero h1{font-size:clamp(1.6rem,1.1rem + 2.4vw,2.7rem);letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero .lead{color:var(--muted);font-size:clamp(.98rem,.9rem + .3vw,1.08rem);max-width:44em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.7rem 1.4rem;
+  font-weight:700;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(47,109,246,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(47,109,246,.4)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{transform:translateY(-2px);border-color:var(--brand-2);color:var(--brand)}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;
+  display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);
+}
+.hero-card img{height:100%;object-fit:cover;aspect-ratio:3/4}
+.hero-card .info{padding:clamp(.9rem,2.4vw,1.3rem)}
+.hero-card .info small{color:var(--muted);display:block;margin-bottom:.35rem}
+.hero-card .info h2{font-size:1.05rem;margin-bottom:.5rem}
+.hero-card .stats{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
+.chip{
+  font-size:.78rem;font-weight:700;padding:.2rem .65rem;border-radius:999px;
+  background:#eef3ff;color:var(--ink-2);border:1px solid #dfe8fb;
+}
+.chip.accent{background:#fff0e8;color:#b8491f;border-color:#ffdcc9}
+.hero-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1.2rem}
+.metric{
+  background:rgba(255,255,255,.75);border:1px solid var(--line);border-radius:.9rem;padding:.75rem .85rem;
+}
+.metric b{display:block;font-size:1.15rem;color:var(--brand)}
+.metric span{font-size:.78rem;color:var(--muted)}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:52em;margin-bottom:clamp(1.2rem,3vw,1.9rem)}
+.sec-head .tag{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:.5rem;
+}
+.sec-head p{color:var(--muted);margin:0}
+
+.grid{display:grid;gap:1.1rem;grid-template-columns:1fr}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;box-shadow:0 4px 16px rgba(28,50,98,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d8f8}
+.card h3{margin-bottom:.45rem}
+.card p{color:var(--muted);font-size:.93rem;margin-bottom:0}
+.card .ico{
+  width:2.4rem;height:2.4rem;border-radius:.75rem;display:grid;place-items:center;
+  background:#eaf1ff;color:var(--brand);font-weight:900;margin-bottom:.75rem;
+}
+
+/* chapter list + filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.1rem;align-items:center}
+.fbtn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;
+  font-size:.88rem;font-weight:600;color:var(--ink-2);transition:.2s;
+}
+.fbtn:hover{border-color:var(--brand-2);color:var(--brand)}
+.fbtn.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,109,246,.28)}
+.chapters{display:grid;gap:.8rem;grid-template-columns:1fr}
+.chapter{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+  display:flex;gap:.9rem;align-items:flex-start;transition:.2s;
+}
+.chapter:hover{border-color:#c9d8f8;transform:translateY(-2px);box-shadow:var(--shadow)}
+.chapter .num{
+  flex:0 0 auto;width:2.6rem;height:2.6rem;border-radius:.7rem;display:grid;place-items:center;
+  background:linear-gradient(140deg,#eaf1ff,#dbe6ff);color:var(--brand);font-weight:900;font-size:.9rem;
+}
+.chapter h3{font-size:1rem;margin-bottom:.25rem}
+.chapter p{margin:0;font-size:.88rem;color:var(--muted)}
+.chapter .meta{font-size:.78rem;color:#8b98b2;margin-top:.35rem}
+.empty{color:var(--muted);padding:1rem;border:1px dashed var(--line);border-radius:12px;text-align:center}
+
+/* split feature */
+.split{display:grid;gap:clamp(1.2rem,3vw,2.2rem);grid-template-columns:1fr;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split figure img{aspect-ratio:4/3;object-fit:cover}
+.split ul{margin:0;padding-left:1.1rem;color:var(--muted)}
+.split li{margin-bottom:.5rem}
+.split li strong{color:var(--ink)}
+
+/* faq */
+.faq{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+.faq + .faq{margin-top:.7rem}
+.faq button.q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;
+  font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:background .2s;
+}
+.faq button.q:hover{background:#f2f6ff}
+.faq .plus{flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;background:#e6eeff;color:var(--brand);
+  display:grid;place-items:center;font-weight:900;transition:transform .25s}
+.faq.open .plus{transform:rotate(45deg)}
+.faq .a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted)}
+.faq.open .a{max-height:26rem}
+.faq .a p{padding:0 1.1rem 1rem;margin:0;font-size:.93rem}
+
+/* community */
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.act{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.55rem 1.1rem;
+  font-weight:700;color:var(--ink-2);display:inline-flex;align-items:center;gap:.4rem;transition:.2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-2px)}
+.act.on{background:#eaf6f0;border-color:#bfe6d5;color:var(--ok)}
+.act.on.like{background:#fff0ea;border-color:#ffd2bd;color:#c04a1d}
+.comments{display:grid;gap:.9rem;margin-top:1.2rem}
+.cmt{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem}
+.cmt .who{display:flex;align-items:center;gap:.6rem;margin-bottom:.4rem}
+.avatar{width:2rem;height:2rem;border-radius:50%;background:linear-gradient(140deg,var(--brand-2),var(--accent-2));
+  display:grid;place-items:center;color:#fff;font-weight:800;font-size:.8rem}
+.cmt .who b{font-size:.92rem}
+.cmt .who span{font-size:.78rem;color:#8b98b2}
+.cmt p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.75rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* to top */
+.totop{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand);font-size:1.1rem;font-weight:900;display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand);color:#fff}
+
+/* footer */
+.site-footer{background:#101a30;color:#c8d3ea;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;gap:1.4rem;grid-template-columns:1fr}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#a9b8d6;font-size:.92rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;color:#9db0d0}
+.foot-bottom{border-top:1px solid #22304d;margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8a9bbc}
+
+@media (min-width:768px){
+  .grid.g2{grid-template-columns:repeat(2,1fr)}
+  .chapters{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1.05fr .95fr}
+  .hero-grid{grid-template-columns:1.05fr .95fr}
+  .foot-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:1024px){
+  .bar{flex-wrap:nowrap}
+  .nav-toggle{display:none}
+  .site-nav{display:block;margin-left:auto;flex:1 1 auto}
+  .site-nav ul{flex-direction:row;justify-content:flex-end;gap:.25rem;margin:0}
+  .site-nav a{padding:.5rem .85rem;font-size:.94rem}
+  .search-box{margin:0 0 0 .8rem;flex:0 0 22rem}
+  .search-box input{padding:.5rem .8rem}
+  .grid.g3{grid-template-columns:repeat(3,1fr)}
+  .hero-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"拯救疯批反派的我总在挨c笔趣阁",
+  "alternateName":"拯救疯批反派的我总在挨c笔趣阁在线阅读",
+  "url":"https://www.wenzhai-book.example/",
+  "description":"拯救疯批反派的我总在挨c笔趣阁书友社区，提供在线阅读、章节目录、人物解析与更新提醒。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.wenzhai-book.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="拯救疯批反派的我总在挨c笔趣阁 首页">
+      <span class="mark" aria-hidden="true">反</span>
+      <span class="t">拯救疯批反派的我总在挨c笔趣阁</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">
+      <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>菜单
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">作品简介</a></li>
+        <li><a href="#world">世界观</a></li>
+        <li><a href="#chapters">章节目录</a></li>
+        <li><a href="#cast">人物志</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#community">书友互动</a></li>
+      </ul>
+      <div class="search-box">
+        <label for="q" class="skip">搜索章节</label>
+        <input id="q" type="search" placeholder="搜索章节标题或关键词" autocomplete="off">
+        <button id="qBtn" type="button">搜索</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">书友社区 · 正版更新提醒</span>
+        <h1 id="heroTitle">拯救疯批反派的我总在挨c笔趣阁</h1>
+        <p class="lead">这是一个关于“改写结局”的故事：当主角一次次穿进被写死的剧本，面对那位反复失控的疯批反派，他唯一能抓住的东西，就是每一次都把自己留在现场。本站围绕《拯救疯批反派的我总在挨c笔趣阁》整理最新章节目录、人物线索、世界观拆解与书友讨论，帮你在追更时把每一条暗线都接上。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#chapters">查看章节目录</a>
+          <a class="btn btn-ghost" href="#intro">先读简介</a>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric"><b>6</b><span>卷主线结构</span></div>
+          <div class="metric"><b>128</b><span>已整理章节</span></div>
+          <div class="metric"><b>12.3万</b><span>书友讨论量</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="夜色中的山峦与冷光，呼应拯救疯批反派的我总在挨c笔趣阁的悬疑氛围" loading="lazy" width="600" height="800">
+        <div class="info">
+          <small>检索热度榜 · 本周第一</small>
+          <h2>一句话看懂这个故事</h2>
+          <p style="margin:0;color:var(--muted);font-size:.9rem;">读者闯进一本烂尾小说，任务只有一个：阻止疯批反派走向黑化结局，代价是自己永远处在最危险的位置上。</p>
+          <div class="stats">
+            <span class="chip">穿越改命</span>
+            <span class="chip">悬疑权谋</span>
+            <span class="chip accent">反派视角</span>
+            <span class="chip">群像</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">About</span>
+        <h2 id="introTitle">作品简介：为什么读者会反复搜这个书名</h2>
+        <p>《拯救疯批反派的我总在挨c笔趣阁》的叙事核心不在于“谁赢了”，而在于“谁先改口”。整部作品把改写命运的过程拆成了一个个可验证的小节点，读者像在整理一份事故报告，每次翻开章节都能发现旧线索换了位置。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>设定：被写死的剧本</h3>
+          <p>原著的最后一章写着反派坠崖，可次日书页自动翻回第一页。为避免循环重演，读者必须在关键节点抵达现场，把角色的选择推向另一条支线。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>处境：始终站在风眼</h3>
+          <p>主角的每一次介入都伴随着危险升级。所谓“挨”并非单纯受难，而是被推着承担反派的情绪、误解与秘密，直到双方建立起不稳定的信任。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>节奏：冷静与失控交替</h3>
+          <p>故事用大量日常细节做缓冲，再在章节末尾收紧。读者刚以为局势缓和，下一章便出现新的证人、新的账本，把之前的判断全部推翻。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>主题：坏人能不能被救</h3>
+          <p>作品反复追问：一个人被全世界预设为恶人之后，是否还有机会被重新理解。答案不轻易给出，而是散落在六卷主线逐步递进的证据里。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">05</div>
+          <h3>人物：各有各的底稿</h3>
+          <p>从疯批反派到记述者、旧部、对手，每个人物都有被删除的经历。人物志栏目按出场顺序整理他们的动机变化，方便回看时对照。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">06</div>
+          <h3>阅读：适合逐卷追读</h3>
+          <p>六卷结构彼此独立又能串成一条长线，适合先看卷一确认风格，再按更新节奏跟进，评论区会同步给出不剧透的前情提要。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="world" aria-labelledby="worldTitle" style="background:linear-gradient(180deg,#f4f7fd,#eaf0fb);">
+    <div class="wrap split">
+      <div>
+        <span class="tag" style="display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;color:var(--accent);margin-bottom:.5rem;">World</span>
+        <h2 id="worldTitle">世界观与规则设定</h2>
+        <p>故事发生在一座以旧书业闻名的江边城市。城市的图书馆、旧书店与档案室构成了主要场景，所有情节推进都围绕“文本如何改写现实”这一设定展开。</p>
+        <ul>
+          <li><strong>书页即契约：</strong>凡是被写进原稿的句子，都会以某种方式在现实中兑现，改写需要付出等量代价。</li>
+          <li><strong>节点不可回避：</strong>关键场景无法跳过，主角必须亲自到场，才能让角色的转折真实发生。</li>
+          <li><strong>记忆会退化：</strong>每完成一次改写，主角都会丢掉一小段个人记忆，这也成为后期最揪心的悬念。</li>
+          <li><strong>反派并非单线：</strong>疯批反派的行为里藏着被删改的旧章节，追查这些断层是解开结局的关键。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d?auto=format&fit=crop&w=900&q=70" alt="江边旧书摊与灯光，对应拯救疯批反派的我总在挨c笔趣阁的城市设定" loading="lazy" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="chapters" aria-labelledby="chaptersTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Chapters</span>
+        <h2 id="chaptersTitle">章节目录与更新动态</h2>
+        <p>按卷筛选最新章节，支持标题关键词过滤。下方列表会同步收录书友整理的章节看点，方便快速定位想看的部分。输入“反派”“账本”“旧书店”等词可直接筛选。</p>
+      </div>
+      <div class="filters" role="group" aria-label="章节筛选">
+        <button class="fbtn active" data-vol="all" type="button">全部</button>
+        <button class="fbtn" data-vol="v1" type="button">卷一 · 序章</button>
+        <button class="fbtn" data-vol="v2" type="button">卷二 · 账本</button>
+        <button class="fbtn" data-vol="v3" type="button">卷三 · 旧书店</button>
+        <button class="fbtn" data-vol="v4" type="button">卷四 · 听证</button>
+        <button class="fbtn" data-vol="v5" type="button">卷五 · 归位</button>
+      </div>
+      <p class="msg" id="filterMsg" aria-live="polite"></p>
+      <div class="chapters" id="chapterList">
+        <article class="chapter" data-vol="v1" data-key="拯救疯批反派的我总在挨c笔趣阁 第一章 车祸前夜 反派 初次见面">
+          <span class="num">01</span>
+          <div><h3>第一章 · 车祸前夜</h3><p>主角第一次进入文本，在雨夜里拦下那辆注定失控的车，也在同一秒被对方记住。</p><div class="meta">卷一 · 序章 · 约 3200 字</div></div>
+        </article>
+        <article class="chapter" data-vol="v1" data-key="第二章 旧书店的钥匙 反派 钥匙 规则">
+          <span class="num">02</span>
+          <div><h3>第二章 · 旧书店的钥匙</h3><p>一把不属于任何门锁的钥匙出现，书架深处传来翻页声，规则第一次被明写。</p><div class="meta">卷一 · 序章 · 约 3400 字</div></div>
+        </article>
+        <article class="chapter" data-vol="v2" data-key="第三章 账本上的墨迹 账本 反派 证据">
+          <span class="num">03</span>
+          <div><h3>第三章 · 账本上的墨迹</h3><p>账本被雨水浸透，字迹却自动复原。主角第一次意识到，有人也在改写。</p><div class="meta">卷二 · 账本 · 约 3600 字</div></div>
+        </article>
+        <article class="chapter" data-vol="v2" data-key="第四章 谁删了那页 反派 删页 证人">
+          <span class="num">04</span>
+          <div><h3>第四章 · 谁删了那页</h3><p>关键证人提前退场，留下的只有一张空白页码，线索指向最不该怀疑的人。</p><div class="meta">卷二 · 账本 · 约 3500 字</div></div>
+        </article>
+        <article class="chapter" data-vol="v3" data-key="第五章 旧书店打烊之后 旧书店 反派 夜谈">
+          <span class="num">05</span>
+          <div><h3>第五章 · 旧书店打烊之后</h3><p>灯灭之后才是真正的对话时间，反派第一次讲起自己被删掉的童年。</p><div class="meta">卷三 · 旧书店 · 约 3800 字</div></div>
+        </article>
+        <article class="chapter" data-vol="v3" data-key="第六章 第二份原稿 原稿 旧书店 反派">
+          <span class="num">06</span>
+          <div><h3>第六章 · 第二份原稿</h3><p>另一份原稿浮出水面，两个版本的结局互相冲突，选择权交到主角手里。</p><div class="meta">卷三 · 旧书店 · 约 4000 字</div></div>
+        </article>
+        <article class="chapter" data-vol="v4" data-key="第七章 听证会开场 听证 反派 公开">
+          <span class="num">07</span>
+          <div><h3>第七章 · 听证会开场</h3><p>场面彻底公开化，反派当众承认最不利的指控，只为替主角挡下一次指控。</p><div class="meta">卷四 · 听证 · 约 4200 字</div></div>
+        </article>
+        <article class="chapter" data-vol="v4" data-key="第八章 无法撤诉的证词 证词 听证 反派">
+          <span class="num">08</span>
+          <div><h3>第八章 · 无法撤诉的证词</h3><p>证词一旦说出便无法收回，主角被迫在沉默与揭穿之间做选择。</p><div class="meta">卷四 · 听证 · 约 4100 字</div></div>
+        </article>
+        <article class="chapter" data-vol="v5" data-key="第九章 归位 反派 结局 记忆">
+          <span class="num">09</span>
+          <div><h3>第九章 · 归位</h3><p>所有被删掉的段落同时回到书里，代价是主角必须交还一段重要记忆。</p><div class="meta">卷五 · 归位 · 约 4300 字</div></div>
+        </article>
+        <article class="chapter" data-vol="v5" data-key="第十章 最后一页 结尾 反派 循环">
+          <span class="num">10</span>
+          <div><h3>第十章 · 最后一页</h3><p>循环是否终结由读者判断。书页合上之前，反派终于学会了说一句完整的话。</p><div class="meta">卷五 · 归位 · 约 4500 字</div></div>
+        </article>
+      </div>
+      <div class="empty" id="emptyTip" hidden>没有匹配的章节，换一个关键词试试，比如“账本”“旧书店”或“反派”。</div>
+    </div>
+  </section>
+
+  <section id="cast" aria-labelledby="castTitle" style="background:#eaf0fb;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Characters</span>
+        <h2 id="castTitle">人物志：六个人撑起一台戏</h2>
+        <p>主角、反派、旧部、记述者、对手与看门人，六条动机线相互牵制，构成《拯救疯批反派的我总在挨c笔趣阁》最耐读的部分。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card"><h3>劫</h3><p>书里的疯批反派，行事果断狠戾，却对“被记住”异常敏感。被反复删除的少年经历，是他所有失控行为的起点。</p></article>
+        <article class="card"><h3>持笔之人</h3><p>误入文本的主角，性格偏执地相信“还可以再改一次”。每完成一次改写，就失去一段自己的记忆。</p></article>
+        <article class="card"><h3>旧部 · 沈林</h3><p>最早追随劫的人，立场在忠诚与自保之间摇摆，是卷二账本风波的直接推动者。</p></article>
+        <article class="card"><h3>记述者</h3><p>负责记录每一次改写的旁观者，语气温和却从不表态，直到听证会才露出真正身份。</p></article>
+        <article class="card"><h3>听证会对手 · 陆迟</h3><p>逻辑严密、不留情面的调查者，专门用证词把矛盾顶到台面，是卷四最大的压力源。</p></article>
+        <article class="card"><h3>旧书店看门人</h3><p>守在书店最深处，不催人就写不上。她的沉默让整座城市的书页有了重量。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=70" alt="台灯下的书页与笔记，对应拯救疯批反派的我总在挨c笔趣阁的阅读指南" loading="lazy" width="900" height="675">
+      </figure>
+      <div>
+        <span class="tag" style="display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;color:var(--accent);margin-bottom:.5rem;">Guide</span>
+        <h2 id="guideTitle">阅读指南与更新提醒</h2>
+        <p>第一次看这本书的读者，建议按“卷一 → 卷二 → 卷三 → 卷四 → 卷五”的顺序追读；只想补细节的老读者，可以直接跳到人物志和常见问答。</p>
+        <ul>
+          <li><strong>批量追更：</strong>把阅读页加入浏览器书签，更新后刷新即可看到最新章。</li>
+          <li><strong>避免剧透：</strong>评论区默认折叠高剧透楼层，需要手动展开。</li>
+          <li><strong>记录线索：</strong>建议准备一张小纸条，记下每次出现的人名与页码，卷二之后会非常好用。</li>
+          <li><strong>移动端体验：</strong>本页已做响应式优化，手机横屏与竖屏均可正常浏览目录与筛选。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">常见问答</h2>
+        <p>围绕《拯救疯批反派的我总在挨c笔趣阁》的章节目录、世界观与阅读方式，收集书友最常问的几个问题。</p>
+      </div>
+      <div class="faq">
+        <button class="q" type="button" aria-expanded="false">这本书一共多少卷？各卷讲什么？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="a"><p>全书规划六卷，目前整理到卷五。卷一交代穿越与规则，卷二围绕账本与证据展开，卷三进入旧书店夜谈，卷四以听证会为核心冲突，卷五回到归位与结局。</p></div>
+      </div>
+      <div class="faq">
+        <button class="q" type="button" aria-expanded="false">主角为什么总是在“挨”？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="a"><p>“挨”是承受的意思。每一次改写都要付出代价，主角必须站在最危险的位置上承担反派的情绪与误解，这是设定的一部分，也是故事张力的来源。</p></div>
+      </div>
+      <div class="faq">
+        <button class="q" type="button" aria-expanded="false">没看过原著可以读吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="a"><p>可以。章节列表的看点简介已经做了前情提要，卷一卷二之间也有明确的时间标记，直接从头看不会混乱。</p></div>
+      </div>
+      <div class="faq">
+        <button class="q" type="button" aria-expanded="false">更新是怎么提醒的？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="a"><p>本页顶部与页脚均提供章节入口，更新后目录会同步出现新条目；也可以在本页点击“收藏”按钮标记关注，再次访问时可在书友互动区看到状态。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" aria-labelledby="communityTitle" style="background:linear-gradient(180deg,#eaf0fb,#f4f7fd);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Community</span>
+        <h2 id="communityTitle">书友互动与讨论</h2>
+        <p>这里是《拯救疯批反派的我总在挨c笔趣阁》书友交流区。点赞、收藏、复制链接都可以看到实时状态，评论区支持逐条展开。</p>
+      </div>
+      <div class="actions">
+        <button class="act like" id="likeBtn" type="button" aria-pressed="false">♡ 点赞 <span id="likeCount">328</span></button>
+        <button class="act" id="favBtn" type="button" aria-pressed="false">☆ 收藏追更</button>
+        <button class="act" id="copyBtn" type="button">🔗 复制链接</button>
+        <button class="act" id="shareBtn" type="button">📣 分享给书友</button>
+      </div>
+      <div class="comments">
+        <article class="cmt">
+          <div class="who"><span class="avatar" aria-hidden="true">雨</span><b>夜雨读卷</b><span>· 12 月 1 日</span></div>
+          <p>卷三旧书店那一段真的写得好，灯灭之后整个空间都安静下来，反派终于愿意讲起自己被删掉的童年。建议先读完卷二再来看，线索会接得特别顺。</p>
+        </article>
+        <article class="cmt">
+          <div class="who"><span class="avatar" aria-hidden="true">迟</span><b>迟到的看客</b><span>· 11 月 29 日</span></div>
+          <p>听证会这个设定很聪明，把私人矛盾掰开放在公开场合，所有人都必须表态。陆迟这个对手不脸谱化，每一步都很稳。</p>
+        </article>
+        <article class="cmt">
+          <div class="who"><span class="avatar" aria-hidden="true">书</span><b>旧书店常客</b><span>· 11 月 26 日</span></div>
+          <p>最喜欢的是“书页即契约”的规则，写下去就一定会兑现。主角的代价设定让整个故事不轻飘，读起来很有分量。</p>
+        </article>
+      </div>
+      <div class="actions">
+        <button class="act" id="moreBtn" type="button">展开更多书友评论</button>
+      </div>
+      <div class="comments" id="moreComments" hidden>
+        <article class="cmt">
+          <div class="who"><span class="avatar" aria-hidden="true">墨</span><b>墨迹未干</b><span>· 11 月 24 日</span></div>
+          <p>账本那两章节奏非常好，字迹自动复原那段有点头皮发麻，说明确实还有第三方在改文本。</p>
+        </article>
+        <article class="cmt">
+          <div class="who"><span class="avatar" aria-hidden="true">归</span><b>归位读者</b><span>· 11 月 20 日</span></div>
+          <p>卷五的代价写得克制，没有煽情，但合上最后一页之后会缓很久。推荐给喜欢结局留白的人。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>拯救疯批反派的我总在挨c笔趣阁</h3>
+        <p>书友自建整理站，围绕“拯救疯批反派的我总在挨c笔趣阁”收录章节索引、人物志、世界观拆解与阅读指南，支持快速搜索与移动端浏览。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#intro">作品简介</a></li>
+          <li><a href="#world">世界观设定</a></li>
+          <li><a href="#chapters">章节目录</a></li>
+          <li><a href="#cast">人物志</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读提示</h3>
+        <ul>
+          <li><a href="#guide">追更与更新提醒说明</a></li>
+          <li><a href="#community">书友讨论区</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">本站内容仅用于阅读索引与书友交流，所涉情节与人物均为作品设定。© 2026 拯救疯批反派的我总在挨c笔趣阁书友社区。</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=navToggle.getAttribute('aria-expanded')==='true';
+    navToggle.setAttribute('aria-expanded',String(!open));
+    siteNav.classList.toggle('open',!open);
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<1024){
+      navToggle.setAttribute('aria-expanded','false');
+      siteNav.classList.remove('open');
+    }
+  });
+
+  /* 章节筛选 */
+  var fbtns=document.querySelectorAll('.fbtn');
+  var items=document.querySelectorAll('#chapterList .chapter');
+  var emptyTip=document.getElementById('emptyTip');
+  var filterMsg=document.getElementById('filterMsg');
+  var currentVol='all';
+  var currentKey='';
+
+  function applyFilter(){
+    var shown=0;
+    items.forEach(function(it){
+      var okVol=currentVol==='all'||it.dataset.vol===currentVol;
+      var okKey=!currentKey||it.dataset.key.toLowerCase().indexOf(currentKey.toLowerCase())>-1;
+      var show=okVol&&okKey;
+      it.style.display=show?'flex':'none';
+      if(show){shown++;}
+    });
+    emptyTip.hidden=shown!==0;
+    if(shown===0){
+      filterMsg.textContent='当前筛选没有结果。';
+    }else if(currentVol==='all'&&!currentKey){
+      filterMsg.textContent='共显示 '+shown+' 章，点击上方分卷按钮可筛选。';
+    }else{
+      filterMsg.textContent='筛选结果：共 '+shown+' 章。';
+    }
+  }
+  fbtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      fbtns.forEach(function(x){x.classList.remove('active');});
+      b.classList.add('active');
+      currentVol=b.dataset.vol;
+      applyFilter();
+    });
+  });
+
+  /* 搜索过滤 */
+  var q=document.getElementById('q');
+  var qBtn=document.getElementById('qBtn');
+  function doSearch(){
+    currentKey=q.value.trim();
+    applyFilter();
+    if(currentKey){
+      filterMsg.textContent='已按“'+currentKey+'”筛选：共显示 '+document.querySelectorAll('#chapterList .chapter:not([style*="none"])').length+' 章。';
+      document.getElementById('chapters').scrollIntoView({behavior:'smooth',block:'start'});
+    }else{
+      showToast('请输入要搜索的章节关键词');
+    }
+  }
+  qBtn.addEventListener('click',doSearch);
+  q.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();doSearch();}
+  });
+  q.addEventListener('input',function(){
+    if(q.value.trim()===''){currentKey='';applyFilter();}
+  });
+  applyFilter();
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=liked?n+1:n-1;
+    likeBtn.classList.toggle('on',liked);
+    likeBtn.setAttribute('aria-pressed',String(liked));
+    likeBtn.firstChild.nodeValue=liked?'♥ 已赞 ':'♡ 点赞 ';
+    showToast(liked?'感谢点赞，已记入书友热度榜':'已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('on',faved);
+    favBtn.setAttribute('aria-pressed',String(faved));
+    favBtn.textContent=faved?'★ 已收藏追更':'☆ 收藏追更';
+    showToast(faved?'已收藏，更新时可在本页查看目录':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=location.href;
+    function done(){showToast('链接已复制，快去分享给书友');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{fallback();}
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享 */
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    var text='我正在看《拯救疯批反派的我总在挨c笔趣阁》，章节目录和人物志整理得很全，推荐一起追更。';
+    if(navigator.share){
+      navigator.share({title:'拯救疯批反派的我总在挨c笔趣阁',text:text,url:location.href})
+        .then(function(){showToast('分享已发出');})
+        .catch(function(){showToast('已生成分享文案，可手动发送');});
+    }else{
+      showToast('已生成分享文案，可手动发送给书友');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq').forEach(function(f){
+    var btn=f.querySelector('.q');
+    btn.addEventListener('click',function(){
+      var open=f.classList.toggle('open');
+      btn.setAttribute('aria-expanded',String(open));
+    });
+  });
+
+  /* 展开更多评论 */
+  var moreBtn=document.getElementById('moreBtn');
+  var moreComments=document.getElementById('moreComments');
+  moreBtn.addEventListener('click',function(){
+    var hidden=moreComments.hidden;
+    moreComments.hidden=!hidden;
+    moreBtn.textContent=hidden?'收起书友评论':'展开更多书友评论';
+    if(!hidden){showToast('已收起更多评论');}
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
