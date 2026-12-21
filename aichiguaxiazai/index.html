@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ai吃瓜下载_AI热点合集安装包_吃瓜工具客户端</title>
+<meta name="description" content="ai吃瓜下载官方页面，提供AI热点合集安装包、吃瓜工具客户端下载与安装说明，聚合每日AI圈热点资讯，安全快速获取。">
+<meta name="keywords" content="ai吃瓜下载,AI热点合集,吃瓜工具客户端,AI圈热点资讯,ai吃瓜">
+<link rel="canonical" href="https://www.ai-chigua.example/">
+<meta property="og:title" content="ai吃瓜下载_AI热点合集安装包_吃瓜工具客户端">
+<meta property="og:description" content="ai吃瓜下载官方页面，提供AI热点合集安装包、吃瓜工具客户端下载与安装说明，聚合每日AI圈热点资讯。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "ai吃瓜",
+  "applicationCategory": "NewsApplication",
+  "operatingSystem": "Windows, macOS, Android, iOS",
+  "description": "ai吃瓜是一款聚合AI圈热点资讯的吃瓜工具客户端，支持每日热点推送、合集追踪与离线收藏。",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"},
+  "publisher": {"@type": "Organization", "name": "ai吃瓜"},
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#1552b8;
+  --brand-soft:#e8f1ff;
+  --accent:#ff7a45;
+  --ink:#17223b;
+  --ink-2:#465268;
+  --line:#dde5f0;
+  --bg:#f6f9fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,34,59,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  font-size:clamp(15px,.9rem + .25vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:8px;top:8px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.3rem;letter-spacing:.5px;color:var(--ink);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo span{
+  width:32px;height:32px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#59a1ff);color:#fff;font-size:.95rem;
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:1.1rem;flex-wrap:wrap}
+nav.main a{color:var(--ink-2);font-weight:600;font-size:.95rem;padding:.3rem 0;border-bottom:2px solid transparent}
+nav.main a:hover,nav.main a:focus{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);font-weight:700;border-radius:10px;padding:.4rem .8rem;cursor:pointer;
+}
+.toggle:focus{outline:3px solid rgba(31,111,235,.4);outline-offset:2px}
+
+/* hero */
+.hero{
+  background:radial-gradient(circle at 15% 10%,#dcebff 0,transparent 55%),
+             radial-gradient(circle at 90% 0%,#ffeade 0,transparent 45%),
+             linear-gradient(180deg,#ffffff,#f2f7ff);
+  padding:3.4rem 0 3rem;border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:999px;padding:.25rem .8rem;font-size:.82rem;font-weight:700;
+}
+h1{font-size:clamp(1.85rem,1.3rem + 2.4vw,3rem);line-height:1.25;margin:1rem 0 .8rem;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand)}
+.lead{color:var(--ink-2);max-width:46ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;padding:.75rem 1.4rem;
+  font-weight:700;border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28)}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);text-decoration:none}
+.hero-facts{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-facts div{font-size:.85rem;color:var(--ink-2)}
+.hero-facts b{display:block;font-size:1.35rem;color:var(--ink)}
+.hero-art{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.7rem;box-shadow:var(--shadow);transform:rotate(-1deg);
+}
+.hero-art img{border-radius:12px}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:60ch;margin-bottom:1.8rem}
+h2{font-size:clamp(1.4rem,1.1rem + 1.2vw,2rem);line-height:1.3;margin-bottom:.6rem}
+h3{font-size:1.12rem;margin-bottom:.5rem}
+.section-head p{color:var(--ink-2)}
+.eyebrow{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:1.5px;text-transform:uppercase}
+
+/* features grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d7f5}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:var(--brand-soft);color:var(--brand-dark);margin-bottom:.9rem;
+}
+.card p{color:var(--ink-2);font-size:.94rem}
+
+/* download panel */
+.download{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.dl-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.dl-item{
+  border:1px solid var(--line);border-radius:14px;padding:1.1rem;background:#fbfdff;
+  display:flex;flex-direction:column;gap:.35rem;
+}
+.dl-item strong{font-size:1rem}
+.dl-item span{font-size:.82rem;color:var(--ink-2)}
+.dl-item button{
+  margin-top:.6rem;background:var(--brand-soft);border:1px solid #cfe0fa;color:var(--brand-dark);
+  font-weight:700;border-radius:10px;padding:.5rem;cursor:pointer;transition:.2s;
+}
+.dl-item button:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.dl-item button.done{background:#e7f8ee;border-color:#b6e6c9;color:#16713a}
+
+/* filter + list */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;
+  font-size:.87rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid rgba(31,111,235,.35);outline-offset:2px}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;
+  border:1px solid var(--line);border-radius:12px;padding:.35rem .7rem;
+}
+.search-box input{border:0;outline:0;font:inherit;padding:.3rem;width:11rem;color:var(--ink)}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,235,.12)}
+
+.news-list{display:grid;gap:1rem}
+.news{
+  display:grid;grid-template-columns:150px 1fr;gap:1.1rem;background:#fff;
+  border:1px solid var(--line);border-radius:var(--radius);padding:.9rem;
+  transition:transform .22s,box-shadow .22s;
+}
+.news:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.news img{border-radius:12px;height:100%;object-fit:cover}
+.news .tag{
+  display:inline-block;font-size:.76rem;font-weight:800;color:var(--brand-dark);
+  background:var(--brand-soft);border-radius:6px;padding:.1rem .5rem;margin-bottom:.35rem;
+}
+.news h3{font-size:1.03rem}
+.news p{color:var(--ink-2);font-size:.9rem}
+.news-foot{display:flex;align-items:center;gap:.9rem;margin-top:.6rem;flex-wrap:wrap;font-size:.83rem;color:var(--ink-2)}
+.act{
+  background:transparent;border:1px solid var(--line);border-radius:999px;padding:.22rem .7rem;
+  cursor:pointer;font:inherit;font-size:.8rem;color:var(--ink-2);transition:.2s;display:inline-flex;gap:.3rem;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.liked{background:#ffeef2;border-color:#f7b9c8;color:#c2185b}
+.act.saved{background:#fff6e6;border-color:#f2d49b;color:#a56600}
+.empty{text-align:center;padding:2rem;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* guide steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{
+  counter-increment:s;content:counter(s);display:grid;place-items:center;
+  width:34px;height:34px;border-radius:50%;background:var(--brand);color:#fff;font-weight:800;margin-bottom:.7rem;
+}
+.step p{font-size:.9rem;color:var(--ink-2)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:700;
+  padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .sign{color:var(--brand);font-weight:800;transition:transform .25s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{max-height:260px;padding-bottom:1rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand),#4a8cff);color:#fff;border-radius:22px;
+  padding:2.4rem;display:grid;grid-template-columns:1.4fr auto;gap:1.4rem;align-items:center;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#e4efff}
+.cta-band .btn{background:#fff;color:var(--brand-dark)}
+.cta-band .btn:hover{background:#eaf2ff;transform:translateY(-2px)}
+
+/* footer */
+footer.site{background:#101a2e;color:#c5d1e4;padding:2.6rem 0 1.4rem;margin-top:2rem}
+footer.site .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer.site a{color:#9fb4d1;font-size:.9rem}
+footer.site a:hover{color:#fff}
+footer.site li{margin-bottom:.45rem;font-size:.9rem}
+.copy{border-top:1px solid #24314a;margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8fa2be;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#101a2e;color:#fff;
+  padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;opacity:0;pointer-events:none;
+  transition:.28s;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(16,26,46,.55);display:none;place-items:center;z-index:95;padding:1rem;
+}
+.modal.open{display:grid}
+.modal-box{background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.6rem;box-shadow:var(--shadow)}
+.modal-box h3{margin-bottom:.6rem}
+.modal-box p{color:var(--ink-2);font-size:.92rem;margin-bottom:1rem}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end}
+.modal-actions button{font:inherit;font-weight:700;padding:.5rem 1.1rem;border-radius:10px;cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink)}
+.modal-actions .primary{background:var(--brand);border-color:var(--brand);color:#fff}
+
+.top-btn{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(31,111,235,.35);
+  opacity:0;transform:translateY(12px);transition:.25s;z-index:60;
+}
+.top-btn.show{opacity:1;transform:translateY(0)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .dl-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  footer.site .cols{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .toggle{display:inline-flex;align-items:center}
+  nav.main{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line)}
+  .hero{padding:2.4rem 0}
+  .grid-3,.grid-2,.dl-grid,.steps{grid-template-columns:1fr}
+  .news{grid-template-columns:1fr}
+  .news img{height:190px}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .cta-band{grid-template-columns:1fr;padding:1.7rem;text-align:left}
+  footer.site .cols{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo"><span>吃</span>ai吃瓜</div>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">产品概览</a></li>
+        <li><a href="#download">下载安装</a></li>
+        <li><a href="#hot">今日吃瓜</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="intro">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">● 2026年12月 · 已更新至 6.4.2</span>
+        <h1><em>ai吃瓜下载</em>：把AI圈每天的热点聚合进一个客户端</h1>
+        <p class="lead">ai吃瓜是一款聚合AI热点资讯的吃瓜工具客户端，围绕模型发布、开源项目、行业动态与产品评测，做每日推送、合集追踪和离线收藏。页面提供各平台安装包与安装说明，下载后可自定义关注标签，把你想看的AI热点一次收齐。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#download">前往下载入口</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">复制页面链接</button>
+        </div>
+        <div class="hero-facts">
+          <div><b>6.4.2</b>当前版本号</div>
+          <div><b>18 万+</b>累计下载量</div>
+          <div><b>每日 9:00</b>热点合集更新</div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70" alt="ai吃瓜客户端界面中展示的AI热点资讯聚合列表" width="900" height="600" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Why ai吃瓜</div>
+        <h2>为什么大家都在用 ai吃瓜下载 客户端看热点</h2>
+        <p>AI圈信息密度高、更新快，网页来回切换容易漏掉关键节点。ai吃瓜客户端把散落在社区、公告、技术博客里的内容做了一层整理，用统一的卡片视图呈现，打开就能顺着时间线往下读。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico">📰</div>
+          <h3>每日热点合集</h3>
+          <p>每天上午自动生成一份AI热点合集，按模型发布、开源动态、产品评测、行业新闻四类归档，标题加一句摘要，三十秒能扫完整个AI圈。</p>
+        </article>
+        <article class="card">
+          <div class="ico">🏷️</div>
+          <h3>标签自定义关注</h3>
+          <p>大模型、多模态、智能体、视频生成、芯片算力等标签可自由勾选，首页只展示与你关注方向相关的内容，减少无效刷屏。</p>
+        </article>
+        <article class="card">
+          <div class="ico">📥</div>
+          <h3>离线收藏与归档</h3>
+          <p>收藏的条目会完整保存标题、摘要与来源链接，网络不佳时依然可以翻阅，重要节点还能生成一份时间线快照导出。</p>
+        </article>
+        <article class="card">
+          <div class="ico">⚡</div>
+          <h3>轻量启动</h3>
+          <p>客户端安装包体积控制在百兆以内，冷启动两秒左右完成，后台内存占用低，旧款笔记本和入门机型同样可以流畅运行。</p>
+        </article>
+        <article class="card">
+          <div class="ico">🔒</div>
+          <h3>本地优先的数据处理</h3>
+          <p>关注标签、收藏条目与阅读进度保存在本地设备，账号只用于多端同步偏好设置，不需要绑定复杂信息即可使用核心功能。</p>
+        </article>
+        <article class="card">
+          <div class="ico">🔁</div>
+          <h3>版本持续迭代</h3>
+          <p>平均每两周推送一次小版本，优化检索速度、修正信息归类，用户可通过客户端内的反馈入口提交问题与建议。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="download" id="download">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Download</div>
+        <h2>ai吃瓜下载 各平台安装包与版本核对</h2>
+        <p>请根据你的设备选择对应安装包。下载前建议核对版本号与文件体积，安装过程中如遇到拦截提示，可参照下方使用指南中的步骤处理。</p>
+      </div>
+      <div class="dl-grid">
+        <div class="dl-item">
+          <strong>Windows 10 / 11</strong>
+          <span>6.4.2 · 68 MB · 64位</span>
+          <button type="button" data-dl="Windows 版 ai吃瓜">获取 Windows 安装包</button>
+        </div>
+        <div class="dl-item">
+          <strong>macOS 12 及以上</strong>
+          <span>6.4.2 · 74 MB · Apple 芯片</span>
+          <button type="button" data-dl="macOS 版 ai吃瓜">获取 macOS 安装包</button>
+        </div>
+        <div class="dl-item">
+          <strong>Android 9 及以上</strong>
+          <span>6.4.2 · 42 MB · APK</span>
+          <button type="button" data-dl="Android 版 ai吃瓜">获取 Android 安装包</button>
+        </div>
+        <div class="dl-item">
+          <strong>iOS 15 及以上</strong>
+          <span>6.4.2 · 58 MB · 测试通道</span>
+          <button type="button" data-dl="iOS 版 ai吃瓜">获取 iOS 安装包</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hot">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Daily Feed</div>
+        <h2>今日吃瓜 · ai吃瓜下载 客户端热点速览</h2>
+        <p>以下是客户端首页当天推送的部分条目示例。通过标签筛选或关键词检索，可以快速定位你想看的AI热点合集内容。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="model" type="button">模型发布</button>
+        <button class="chip" data-filter="oss" type="button">开源动态</button>
+        <button class="chip" data-filter="product" type="button">产品评测</button>
+        <button class="chip" data-filter="industry" type="button">行业新闻</button>
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索热点</label>
+          <input id="searchInput" type="search" placeholder="搜索热点关键词" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="news-list" id="newsList">
+        <article class="news" data-cat="model" data-keywords="多模态 推理 上下文 模型">
+          <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=400&q=70" alt="多模态大模型发布会现场屏幕演示" width="400" height="300" loading="lazy">
+          <div>
+            <span class="tag">模型发布</span>
+            <h3>新一代多模态模型上线，长上下文与图像理解同步升级</h3>
+            <p>面向文档、图表与视频帧的理解能力在本轮更新中得到加强，官方同步开放了较低成本的调用档位，开发者可在测试环境先行体验。</p>
+            <div class="news-foot">
+              <button class="act like" type="button">👍 点赞 <b data-count="128">128</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <span>来源：模型开放平台公告</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-cat="oss" data-keywords="开源 推理框架 部署">
+          <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=400&q=70" alt="开源推理框架代码在终端中运行的界面" width="400" height="300" loading="lazy">
+          <div>
+            <span class="tag">开源动态</span>
+            <h3>轻量推理框架发布新版，显存占用进一步压缩</h3>
+            <p>新版本引入了更省显存的量化策略与调度方式，在消费级显卡上即可跑通中等规模模型，社区已补充完整的中文部署文档。</p>
+            <div class="news-foot">
+              <button class="act like" type="button">👍 点赞 <b data-count="96">96</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <span>来源：开源社区仓库</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-cat="product" data-keywords="评测 写作 效率 办公">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=400&q=70" alt="AI办公产品在笔记本屏幕上进行内容评测" width="400" height="300" loading="lazy">
+          <div>
+            <span class="tag">产品评测</span>
+            <h3>四款AI办公助手横向评测：写作、摘要与表格能力对比</h3>
+            <p>本轮评测覆盖写作润色、长文摘要与表格整理三类场景，从准确率、响应速度和编辑体验三个维度给出实测结果，适合团队选型参考。</p>
+            <div class="news-foot">
+              <button class="act like" type="button">👍 点赞 <b data-count="231">231</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <span>来源：ai吃瓜评测组</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-cat="industry" data-keywords="算力 芯片 基础设施 行业">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=70" alt="数据中心机柜中的算力芯片与服务器设备" width="400" height="300" loading="lazy">
+          <div>
+            <span class="tag">行业新闻</span>
+            <h3>数据中心扩容消息密集，推理算力需求持续走高</h3>
+            <p>多家云服务商更新了算力规划，推理侧资源调度成为关注重点，相关硬件供应与能耗管理方案也在近期集中披露。</p>
+            <div class="news-foot">
+              <button class="act like" type="button">👍 点赞 <b data-count="74">74</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <span>来源：产业观察</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-cat="model" data-keywords="智能体 工具调用 工作流">
+          <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=400&q=70" alt="开发者在屏幕上调试智能体工作流" width="400" height="300" loading="lazy">
+          <div>
+            <span class="tag">模型发布</span>
+            <h3>智能体工作流支持多步工具调用，任务成功率提升</h3>
+            <p>新版调度支持在长任务中自动回退与重试，复杂步骤被拆解为可观察的节点，便于排查失败环节并调整参数。</p>
+            <div class="news-foot">
+              <button class="act like" type="button">👍 点赞 <b data-count="152">152</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <span>来源：技术社区</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-cat="product" data-keywords="视频生成 创作 剪辑">
+          <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=400&q=70" alt="视频生成工具在剪辑软件中渲染画面" width="400" height="300" loading="lazy">
+          <div>
+            <span class="tag">产品评测</span>
+            <h3>视频生成工具实测：镜头连贯性与口型同步表现</h3>
+            <p>在三十秒短片的测试任务里，几款工具在镜头衔接与人物一致性上表现分化，音频对口型的延迟问题仍需手动修正。</p>
+            <div class="news-foot">
+              <button class="act like" type="button">👍 点赞 <b data-count="187">187</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <span>来源：ai吃瓜评测组</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyTip" hidden>没有匹配的热点条目，换个关键词试试，例如“开源”“评测”“多模态”。</div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">How to install</div>
+        <h2>ai吃瓜下载 安装与首次配置指南</h2>
+        <p>客户端安装流程并不复杂，按下面四步操作即可完成部署。首次打开时会引导你选择关注标签，这一步直接决定首页推送的内容方向。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选择安装包</h3>
+          <p>核对设备系统与位数，Windows 选 64 位安装包，macOS 按芯片类型选择；移动端注意来源渠道的清晰度。</p>
+        </div>
+        <div class="step">
+          <h3>完成安装</h3>
+          <p>桌面端双击安装包并按提示操作；部分系统会提示来源验证，确认后即可继续，安装路径建议保持默认。</p>
+        </div>
+        <div class="step">
+          <h3>选择关注标签</h3>
+          <p>首次启动选择模型发布、开源动态、产品评测等标签，数量不限，后续可在设置中随时调整。</p>
+        </div>
+        <div class="step">
+          <h3>开启每日推送</h3>
+          <p>在通知设置中打开热点合集推送，设定合适的推送时间。开启后每天按时收到当日重点条目。</p>
+        </div>
+      </div>
+      <div class="grid-2" style="margin-top:1.6rem">
+        <article class="card">
+          <h3>下载速度不理想怎么办</h3>
+          <p>如遇到下载缓慢或中断，可更换网络环境后重试，或使用客户端内置的断点续传方式重新获取安装包。下载完成后建议核对文件体积，与页面标注一致即可放心安装。</p>
+        </article>
+        <article class="card">
+          <h3>关于数据与隐私</h3>
+          <p>ai吃瓜下载 安装包不包含额外推广组件，关注标签、收藏条目、阅读记录均保存在本地。我们希望热点订阅这件事尽量简单干净，界面上不保留多余的停留设计。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">FAQ</div>
+        <h2>关于 ai吃瓜下载 的常见问题</h2>
+        <p>整理自用户反馈中最常被问到的几个问题，点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">ai吃瓜下载 是免费的吗？<span class="sign">＋</span></button>
+          <div class="faq-a">客户端下载与使用均为免费，热点浏览、标签订阅、离线收藏等核心功能不设门槛。未来如有新增的增值功能，会在客户端内单独说明并按需选择，不影响基础体验。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">推送内容会不会很多，打扰日常？<span class="sign">＋</span></button>
+          <div class="faq-a">默认每天一次合集推送，且只在设定时间段发送。你也可以关闭推送，改为主动打开客户端查看，首页依然会按标签顺序排列当天全部条目。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">换设备后以前的收藏还能找回吗？<span class="sign">＋</span></button>
+          <div class="faq-a">登录同一账号后可在多端同步偏好设置与收藏列表；如不登录，数据仅保留在当前设备，卸载前请留意导出备份。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">安装时系统提示来源未知如何处理？<span class="sign">＋</span></button>
+          <div class="faq-a">这属于系统对安装包的常规校验提示，在系统设置的来源与安全选项中放行本次安装即可。建议只使用本页面提供的安装包入口，避免来源不明的文件。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发现条目有误或有建议怎么反馈？<span class="sign">＋</span></button>
+          <div class="faq-a">客户端内有反馈入口，可对单条内容提交纠正说明。我们会在后续版本中核对并修正归类，用户的反馈也是排序优化的重要依据。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>准备好开始每日吃瓜了吗？</h2>
+          <p>现在就完成 ai吃瓜下载，选好你的关注标签，把每天散落的AI热点收进一个客户端里。</p>
+        </div>
+        <a class="btn" href="#download">获取安装包</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>ai吃瓜</h3>
+        <p style="font-size:.9rem;color:#9fb4d1">聚合AI圈每天的热点资讯与产品评测，ai吃瓜下载 页面提供各平台安装包与安装说明，帮助你用更少的时间跟上变化。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">产品概览</a></li>
+          <li><a href="#download">下载安装</a></li>
+          <li><a href="#hot">今日吃瓜</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li>模型发布跟踪</li>
+          <li>开源项目动态</li>
+          <li>AI产品横向评测</li>
+          <li>行业与算力观察</li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与支持</h3>
+        <ul>
+          <li><a href="#guide">安装使用指南</a></li>
+          <li><button class="act" type="button" id="reportBtn" style="border:0;padding:0;font-size:.9rem">问题反馈</button></li>
+          <li><a href="#faq">版本与兼容</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 ai吃瓜 · 热点资讯聚合工具</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <h3 id="reportTitle">反馈与举报</h3>
+    <p>如发现条目存在信息错误、来源不清或内容与AI热点无关，请填写简要说明，我们会尽快核对处理。</p>
+    <label for="reportText" class="skip">反馈说明</label>
+    <textarea id="reportText" rows="4" style="width:100%;border:1px solid #dde5f0;border-radius:10px;padding:.7rem;font:inherit;margin-bottom:1rem" placeholder="请描述具体条目与问题"></textarea>
+    <div class="modal-actions">
+      <button type="button" id="reportCancel">取消</button>
+      <button type="button" class="primary" id="reportSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast'), timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 导航折叠
+  var toggle = document.getElementById('navToggle'), nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单';
+    }
+  });
+
+  // 复制链接
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('已选中地址栏链接，按 Ctrl+C 复制');
+    }
+  });
+
+  // 下载按钮反馈
+  document.querySelectorAll('[data-dl]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      btn.textContent = '已加入下载队列 ✓';
+      btn.classList.add('done');
+      showToast(btn.dataset.dl + ' 安装包准备就绪');
+    });
+  });
+
+  // 点赞与收藏
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('b'), n = parseInt(num.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      num.dataset.count = liked ? n + 1 : n;
+      num.textContent = num.dataset.count;
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    });
+  });
+
+  // 标签筛选 + 搜索
+  var chips = document.querySelectorAll('.chip'), items = document.querySelectorAll('#newsList .news');
+  var emptyTip = document.getElementById('emptyTip'), searchInput = document.getElementById('searchInput');
+  var current = 'all';
+  function apply(){
+    var q = searchInput.value.trim().toLowerCase(), shown = 0;
+    items.forEach(function(item){
+      var catOK = (current === 'all' || item.dataset.cat === current);
+      var text = (item.textContent + ' ' + (item.dataset.keywords || '')).toLowerCase();
+      var qOK = !q || text.indexOf(q) > -1;
+      var ok = catOK && qOK;
+      item.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.hidden = shown > 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      current = chip.dataset.filter;
+      apply();
+    });
+  });
+  searchInput.addEventListener('input', apply);
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement, open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 反馈弹窗
+  var modal = document.getElementById('reportModal');
+  document.getElementById('reportBtn').addEventListener('click', function(){ modal.classList.add('open'); });
+  document.getElementById('reportCancel').addEventListener('click', function(){ modal.classList.remove('open'); });
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    modal.classList.remove('open');
+    document.getElementById('reportText').value = '';
+    showToast('反馈已提交，感谢你的帮助');
+  });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('open'); });
+
+  // 回到顶部
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+</body>
+</html>
